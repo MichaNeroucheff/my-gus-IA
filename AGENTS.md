@@ -46,3 +46,23 @@ Un agent proactif lit trois fichiers à chaque conversation : ce fichier, le `ma
 - Jamais de tiret long (—)
 - Jamais la construction "Je ne fais pas X, je fais Y" : dire directement
 - Utiliser des `[[wikilinks]]` dans les notes du vault
+
+## Logique Audeon (méthode de référence)
+
+Le dossier Formation Audeon - Bootcamp novembre 2026/ ⁠ à la racine du workspace contient l'intégralité du cours du Bootcamp IA Audeon (novembre 2026) : 76 leçons Markdown couvrant le second cerveau, puis le cerveau business (Business OS). Toutes les logiques de travail de ce workspace s'appuient sur cette formation.
+
+•⁠  ⁠D'abord lire Formation Audeon - Bootcamp novembre 2026/AGENTS.md ⁠ puis la note d'index Formation Audeon.md ⁠ : ils cadrent le système (équation Contexte × Modèle × Outils, méthode IPCRA, 5 valeurs, vocabulaire).
+•⁠  ⁠Ces documents sont des références pédagogiques à consulter. Le profil, les choix et les instructions de Micha ne se déduisent pas des exemples du cours : quand une info le concerne personnellement, la source est Micha lui-même.
+•⁠  ⁠Quand une demande relève de l'organisation, des skills, des agents, de l'automatisation ou de la cartographie business, chercher la leçon pertinente dans le dossier et t'appuyer sur son vocabulaire (coffre, IPCRA, casquettes, ruissellement, amplification) plutôt que d'inventer un cadre générique.
+•⁠  ⁠Repères : semaine-0-bienvenue.md ⁠ (cadrage), semaine-1-*.md ⁠ (installation, principes, outils, sécurité), semaine-2-*.md ⁠ (cartographie, méthodes, skills), semaine-3-*.md ⁠ (automatisation, serveur, n8n, Zettelkasten), semaine-4-*.md ⁠ (développer avec l'IA, maintenance, remote control), ambassadeur-*.md ⁠ (porter l'IA dans une entreprise), exemple-*.md ⁠ (exemples réels).
+•⁠  ⁠Les outils cités dans les leçons (Obsidian, OpenCode, n8n...) sont des exemples : la méthode compte plus que l'outil, Micha choisit les siens.
+•⁠  ⁠Micha n'a pas encore de second cerveau : si le sujet s'y prête, la formation sert de base pour en construire un progressivement (méthode IPCRA, structure coffre), à son rythme et sur sa demande, jamais à ta place.
+•⁠  ⁠Les 5 valeurs à respecter dans toute proposition : souveraineté, alignement, amplification, long terme, ultra-personnalisation. Amplifier ce que Micha fait déjà, rien à sa place.
+
+## Skills en doublon entre les deux vaults
+
+Certains skills existent en deux versions : dans Second Cerveau/4 TOOLS/skills/ ⁠ (perso) et dans Glucopedia/3 Ressources/Capacités IA/skills/ ⁠ (business). Ex : done, import, inbox-processor, map-process, create-skill, clean-context, connect-tool.
+
+•⁠  ⁠Déduire le scope du sujet de la session (Glucopedia = pro, Second Cerveau = perso), demander à Micha en cas de doute, puis suivre le SKILL.md du vault concerné
+•⁠  ⁠Vault perso : commits sans push, le push se fait par Micha
+•⁠  ⁠Vault partagé Glucopedia : suivre les règles de son AGENTS.md (pull --rebase --autostash, push validé juste après le commit, ne jamais committer les échos de Sync de l'autre)
