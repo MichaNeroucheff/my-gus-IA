@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# IDE JetBrains
+.idea/
+
+# Obsidian local/workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+Second Cerveau/.obsidian/workspace.json
+Second Cerveau/.obsidian/graph.json
+Second Cerveau/.obsidian/plugins/readwise-official/data.json
+
+# Obsidian trash
+.trash/
+
+# Temporary files
+*.tmp
+*.temp
+~*
+.obsidian/app.json
+
+# Repos git indépendants imbriqués (voir Glucopedia/3 Ressources/Infrastructure/Git et partage des vaults.md)
+/Glucopedia/
+/Template - Vault Brain Entreprise v1/
+
+*.env
+*.env.local
+*.env.*.local
+
