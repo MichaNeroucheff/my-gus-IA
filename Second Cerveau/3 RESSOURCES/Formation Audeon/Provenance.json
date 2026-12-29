@@ -1,0 +1,411 @@
+{
+  "templateVersion": "2026.12.15-0f5a7b60",
+  "templateCommit": "0f5a7b60d833286a7e19b8ab1efcb1fce60c2a64",
+  "courseSlug": "ia-novembre-2026",
+  "generatedAt": "2026-12-29T14:15:21.099Z",
+  "contentRevision": "036224edf02345fa552f61067434799b9977d8def96b1b971b56e6c76dbf6d89",
+  "templateSha256": "3c028295a4dfb9cdc80f937c5032a7e636cfaf9c161c76ee5e7d3b04f3e7a7cf",
+  "updateRule": "Instantané du cours déployé au téléchargement. Aucun remplacement automatique des notes ou annotations existantes.",
+  "files": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "aedee45eefa4d6cbb518079a9ecc781507b1ca61ba5d77f3031588520400230b",
+      "bytes": 799
+    },
+    {
+      "file": "Index.md",
+      "sha256": "8e2414c762de659361cdff04304eb78ebf932b15ff5e95499db2f1975bf0d033",
+      "bytes": 5928
+    },
+    {
+      "file": "semaine-0-bienvenue.md",
+      "sha256": "853e5037cafca85fdb19f0b16e384f612cbe0d1232ff39764895cfab52e16d4b",
+      "bytes": 7678
+    },
+    {
+      "file": "semaine-1-anatomie-systeme.md",
+      "sha256": "d4b69056042568d26c53c987000ee14677be95bad5511ebeee615f80bf6c6d33",
+      "bytes": 29367
+    },
+    {
+      "file": "semaine-1-structure-couts.md",
+      "sha256": "99bbd1b450542c1e0277d5396642bc5ecf16b41d580ba9d461c0c7b04991d83d",
+      "bytes": 9012
+    },
+    {
+      "file": "semaine-1-prerequis-bonnes-pratiques.md",
+      "sha256": "33f7d8204262bc7cc8c3a12430915af68d5744ceef3b9234af411eb82ceb18e3",
+      "bytes": 6817
+    },
+    {
+      "file": "semaine-1-installation-technique.md",
+      "sha256": "fcdc231c5981e01d42b3ae123cee837e2a3a41c6317d7e1d5f22f562fe0d0ce6",
+      "bytes": 32402
+    },
+    {
+      "file": "semaine-1-vault-perso.md",
+      "sha256": "7ac06190787379e3083b086944b18057ac30c7fc9ab18826ed0a65920b9f1ed8",
+      "bytes": 17483
+    },
+    {
+      "file": "semaine-1-parler-a-lia.md",
+      "sha256": "b1097dd478f7e3f71b0d6fa376b88cd4c5ea7951ec411a0ef4a8d21d17ecad9b",
+      "bytes": 12320
+    },
+    {
+      "file": "semaine-1-principes-second-cerveau.md",
+      "sha256": "1e76057c7e2d018d5343bef74b84a656931deef04defd41e88b3378a34856d3a",
+      "bytes": 7841
+    },
+    {
+      "file": "semaine-1-installer-outils-ia.md",
+      "sha256": "44a97d507f550e348149f5d79e0a236c43cd6b278a92521634c828cd1b1fa651",
+      "bytes": 14528
+    },
+    {
+      "file": "semaine-1-opencode.md",
+      "sha256": "ccd65859c01bf8aa25187136d30fb7eb8a1bb831362ff9cd053e4226be14f1a5",
+      "bytes": 15596
+    },
+    {
+      "file": "semaine-1-naviguer-obsidian.md",
+      "sha256": "98c18b018b1ce3ac691a464ebb3ec655f2777c1a60a6cb17f432628fffa9e6cd",
+      "bytes": 1340
+    },
+    {
+      "file": "semaine-1-contexte-holistique.md",
+      "sha256": "8d331a2748f6ed2b17640f93c3b0975f971d745ab4985db0faee7ea393d487ed",
+      "bytes": 14997
+    },
+    {
+      "file": "semaine-1-capturer-organiser.md",
+      "sha256": "176bfc009de40618c52b06538972aac9e86c30db1a3684792b968c0dbe800229",
+      "bytes": 12223
+    },
+    {
+      "file": "semaine-1-weekly-review.md",
+      "sha256": "06a9419766cb3cacd6629723ee19959e7e5b8602ab9e3a74447a39344859dee9",
+      "bytes": 7416
+    },
+    {
+      "file": "semaine-1-choisir-modele-ia.md",
+      "sha256": "f564f81d11c8bd8cc3f0c043b20b55bb92bb65d9d1127dc723079696b7d94693",
+      "bytes": 13661
+    },
+    {
+      "file": "semaine-1-importer-notes.md",
+      "sha256": "ae1dcf26bef9c696ff5de5cecb720aff9e53b70f8522a2be6729f22da7dbef8f",
+      "bytes": 14534
+    },
+    {
+      "file": "semaine-1-deja-second-cerveau.md",
+      "sha256": "107021900e8d32fe13c3e6faee66dd1196269e4532481d15a981e786c4dfc959",
+      "bytes": 15030
+    },
+    {
+      "file": "semaine-1-lexique-ia.md",
+      "sha256": "1a8dd95c546cc3f9e30932520355f97153e65b6ed8d7a008d166dd2fe3eb7278",
+      "bytes": 12883
+    },
+    {
+      "file": "semaine-1-securite.md",
+      "sha256": "e9f60fcd6e386c8b6cc92c5b3b2bf3f33ea6602685c1c2b34569c4ac8f937e90",
+      "bytes": 29004
+    },
+    {
+      "file": "semaine-1-anonymisation.md",
+      "sha256": "ed59e819a4ffbe3781ce8a80ccc0bdc04848ee3c482d8b3a500060a96bbcf80b",
+      "bytes": 17373
+    },
+    {
+      "file": "semaine-1-coffre-equipe.md",
+      "sha256": "11f0ceecc3b5b79f1a9e983adb66afbc6e933454313c98b34148b9a5700f4872",
+      "bytes": 16178
+    },
+    {
+      "file": "semaine-1-firecrawl.md",
+      "sha256": "9bad5c65e0e4f88d9a2db4bfc00a21524f95f92cb8d6d5af557067bb87bf9c30",
+      "bytes": 2924
+    },
+    {
+      "file": "semaine-1-controle-navigateur.md",
+      "sha256": "f38106d8aef018dc1b19a2f7fabfc21f79d51dad7ed8b9e762cb0558a44d9dc1",
+      "bytes": 7167
+    },
+    {
+      "file": "semaine-1-generer-images.md",
+      "sha256": "7058ccbfa38f45ec81e5bfec224915d922c0f5daf66e0aa85b8c6f2ce66a10b2",
+      "bytes": 8286
+    },
+    {
+      "file": "semaine-1-fathom.md",
+      "sha256": "84c9a2a7a3507945bf3ef78fff62de195d8c3b935f79b0451b93f55b56df0aeb",
+      "bytes": 5801
+    },
+    {
+      "file": "semaine-4-remote-control.md",
+      "sha256": "c9745f321ee3ac192c69d139f776154be4eb415c1709d8fffe731234fe855840",
+      "bytes": 3394
+    },
+    {
+      "file": "semaine-1-vectoriser-coffre.md",
+      "sha256": "3e5cbbe6179561b1e50015c74222357a8e9b91713746a02848ca4087db39f144",
+      "bytes": 11210
+    },
+    {
+      "file": "semaine-1-google-workspace.md",
+      "sha256": "da2ac5f3877fb17bd066f3509fe45e200138d1ebd38d10db8506e34fb1b9ac09",
+      "bytes": 6059
+    },
+    {
+      "file": "semaine-1-beeper.md",
+      "sha256": "2d489590d9a5f9092908f68f52e7fe91454d923719b929713a7f3e11f69e91a1",
+      "bytes": 5564
+    },
+    {
+      "file": "semaine-1-microsoft-365.md",
+      "sha256": "66dc371566ba563403a2220b0dc0e6fc4d937ee18c5cf94a5e3eb21d7ef33fb4",
+      "bytes": 8278
+    },
+    {
+      "file": "semaine-1-himalaya-emails.md",
+      "sha256": "59f1a8649260122ad2998935ab5da3449424b96a6576c78ce2e8c9257da929d2",
+      "bytes": 10435
+    },
+    {
+      "file": "semaine-1-fichiers-office.md",
+      "sha256": "d1c080c0150c2ddbd9315101da57e0904c8ea5db80e9b3d9e32d1ad5af6dc89b",
+      "bytes": 9223
+    },
+    {
+      "file": "semaine-1-frontend-slides.md",
+      "sha256": "d2939ebf89b1a0c966b631a2a215fc2ce39a272e0dea9154b2679633e5bb434f",
+      "bytes": 1810
+    },
+    {
+      "file": "semaine-1-utiliser-ia-terminal.md",
+      "sha256": "03ce82cfd22b44f5a121fa479f589937b0542ef2ce40db4b06e0a92ff0198d7f",
+      "bytes": 6142
+    },
+    {
+      "file": "semaine-1-claude-code-coffre.md",
+      "sha256": "fd30942989a90dff3aade473cd5293c246bc9103479e3e144fc4d83cfaf97c6a",
+      "bytes": 13991
+    },
+    {
+      "file": "semaine-1-codex-coffre.md",
+      "sha256": "d68e2ad60b0cb22e30afa0b4188033fc0d46be8f4af414330eb6a64e1dbcb240",
+      "bytes": 8768
+    },
+    {
+      "file": "semaine-3-zettelkasten.md",
+      "sha256": "32510b64b2f8946db93dca4400fafb82ff17dee367c4f825cfa6e7fd15180001",
+      "bytes": 16194
+    },
+    {
+      "file": "semaine-2-cartographier.md",
+      "sha256": "18ae025b7acf490eb3d52fad59d6c5d771c56a64e1526c3dd92bda9651a1c06a",
+      "bytes": 12732
+    },
+    {
+      "file": "exemple-cartographie.md",
+      "sha256": "15363089e360b2a2e11c17cd2c87ce98ea9baeef56952040fa2330e7bbbb3da8",
+      "bytes": 5459
+    },
+    {
+      "file": "semaine-2-mapper-business.md",
+      "sha256": "8a0f4e0a2ac8bfed20a99991ebf8d3136f2803aeb71dfabd25ca587369b4dd9b",
+      "bytes": 4871
+    },
+    {
+      "file": "semaine-2-creer-skills.md",
+      "sha256": "3ec8e50cb1913c992b10335e54e0a626e5ca14ea549b655093243cc5531416e9",
+      "bytes": 18998
+    },
+    {
+      "file": "semaine-2-trouver-methodes.md",
+      "sha256": "6ff6b5aca6cfcb9ae61e1b307f6506e23e2a2ec31f1f01de322b9234f9cfb043",
+      "bytes": 4516
+    },
+    {
+      "file": "semaine-2-agents.md",
+      "sha256": "0ad613dce9acab80a9078f9aa73e87c7d4a9a6a37d9d3bbf19b56795f5ddb8df",
+      "bytes": 17716
+    },
+    {
+      "file": "exemple-skill-veille-ia.md",
+      "sha256": "c116fd92587083b2db86a26bd307902759f2549993bbc267c5b839d0e7e0a52e",
+      "bytes": 3740
+    },
+    {
+      "file": "semaine-2-taches-cas-eliott.md",
+      "sha256": "661716ff4025cf458d84e217c99d74db23d120665d8996d982b802a38b34111a",
+      "bytes": 12696
+    },
+    {
+      "file": "ambassadeur-introduction.md",
+      "sha256": "2426c64a93e7dab6db1576d5756f743cf0cbbca20c671693e5a93caa847bcf02",
+      "bytes": 3448
+    },
+    {
+      "file": "ambassadeur-implementer-lia.md",
+      "sha256": "628df84466535dd695de9e6f92629b28d439b1a0aa11c5f8848b69bd979b11ff",
+      "bytes": 29297
+    },
+    {
+      "file": "ambassadeur-comprendre-le-setup.md",
+      "sha256": "45c93cb65d4f753ff13773ed202bb0025fd90c0f71ed7a943909b1672d5b5be1",
+      "bytes": 19602
+    },
+    {
+      "file": "ambassadeur-structurer-le-contexte.md",
+      "sha256": "b746e1fa816ded7c8880fda2f07ed04f8aadc415cc270b9fc2813b643e12032f",
+      "bytes": 23546
+    },
+    {
+      "file": "ambassadeur-importance-des-skills.md",
+      "sha256": "62e961301ebf9716c2140beb16db420b4115e9935f35c46030885e0364f2246e",
+      "bytes": 23499
+    },
+    {
+      "file": "semaine-1-contexte-entreprise.md",
+      "sha256": "47025ba3622032f9bc1470b69360b1860b42750cbbf97c03add6d4bc236315be",
+      "bytes": 16950
+    },
+    {
+      "file": "semaine-4-hackathon.md",
+      "sha256": "c97813b7b38a09f8ba5bf9e2c943fda2d5e7178db5c0f96901e3f3482df83d66",
+      "bytes": 6372
+    },
+    {
+      "file": "semaine-4-developper-avec-ia.md",
+      "sha256": "62b6e9ab2a2a935863a0d7e0025ce32b729f59d684a85069981704822dd00252",
+      "bytes": 7903
+    },
+    {
+      "file": "semaine-4-creer-site-ia.md",
+      "sha256": "d6f262f468798db29d17fc9a86bb52eccd31763cfe82cdba2e812cc24e09efe8",
+      "bytes": 6493
+    },
+    {
+      "file": "semaine-4-maintenir-systeme.md",
+      "sha256": "5855e18b561cf3806309032d2fa07b4a35c4957ceddd4caa52a501061bf6481a",
+      "bytes": 6808
+    },
+    {
+      "file": "semaine-4-routines-maintenance.md",
+      "sha256": "c9c5294df9658eaaa9d7426959087e550ac39df9ee0b009113939fe52f5fdd90",
+      "bytes": 9528
+    },
+    {
+      "file": "semaine-4-apprendre-avec-ia.md",
+      "sha256": "95526a347370ef4098ca3e4e59598f7e2c06ecb37330ccfb3fae160fd6a2828f",
+      "bytes": 6665
+    },
+    {
+      "file": "semaine-4-ambition-morale.md",
+      "sha256": "db3184c2dd3ebfd20448b4afebec8beefc96a3272208ba623df8e1d9c67179d0",
+      "bytes": 4508
+    },
+    {
+      "file": "semaine-3-introduction.md",
+      "sha256": "71cc1fb76b6199f12fa980584ee0a9969f940484d654cc27531ec74a357b992f",
+      "bytes": 3624
+    },
+    {
+      "file": "semaine-3-pourquoi-automatiser.md",
+      "sha256": "13c2bdb2675a85bbb6bfa261e20e602822972dd52cb73916275c6a6ac0a2ae44",
+      "bytes": 16223
+    },
+    {
+      "file": "semaine-3-interface-n8n.md",
+      "sha256": "c634b42e3c6130d2c1542d6c6aac6e277d0c6660560766163287a2e1c499aad6",
+      "bytes": 15352
+    },
+    {
+      "file": "semaine-3-architecture-automatisation.md",
+      "sha256": "8cdec61c4582d18400bb0b7701ba2627920e20eb1cc8ef8c7881161ca5f6d7da",
+      "bytes": 25121
+    },
+    {
+      "file": "semaine-3-configurer-mcp.md",
+      "sha256": "60c55e26ac82b0d9242e7b547318b80e6933e9c36c95e6a0e6db368a2569fc0e",
+      "bytes": 4950
+    },
+    {
+      "file": "semaine-3-bloc-agent.md",
+      "sha256": "50c7c6c9f1053ce1f8dae836d7d6972062db6d57411105d92502ef28f7d94a64",
+      "bytes": 26907
+    },
+    {
+      "file": "semaine-3-modeles-de-decision.md",
+      "sha256": "5dcf685ff0d17e8c3a6e55eb54d7f14a9dbc8c139beb00582e6a56f694476cc7",
+      "bytes": 24903
+    },
+    {
+      "file": "semaine-3-contexte-dynamique.md",
+      "sha256": "003dbd2f925aac12e69afbe45877dc31cdb4830d2c2abfb045e842fc56916118",
+      "bytes": 22362
+    },
+    {
+      "file": "semaine-3-skills-acces-donnees.md",
+      "sha256": "0392772ec0d6d9a65de1076ff34dc5d098f1c465e9f8e5b308a8c3d1b9e9fc96",
+      "bytes": 8403
+    },
+    {
+      "file": "semaine-3-nocodb.md",
+      "sha256": "8024f2ada2b161dfa5f3303ec5ea2694a8c14638b4bad668716838c759cd571f",
+      "bytes": 17375
+    },
+    {
+      "file": "semaine-3-besoin-serveur.md",
+      "sha256": "0fe1707995c9eba2d2decd872233ae442e70eaaa778eac5a439a08b99e45aac7",
+      "bytes": 12168
+    },
+    {
+      "file": "semaine-3-serveur-ia.md",
+      "sha256": "7f6c18b1d1d4838326be037e17b0ea9d437a4dbc7d4afaab0b9285597c6c43c9",
+      "bytes": 29512
+    },
+    {
+      "file": "semaine-3-ia-opencode.md",
+      "sha256": "32f3e870588d46a65d7d9cb1fd2ed1ae15252b27709b965e2d9d4a927e5de8e5",
+      "bytes": 36543
+    },
+    {
+      "file": "semaine-3-ia-claude-code.md",
+      "sha256": "891f06800757a82085db623ba0dc535234dc51a78dc13ee21cb1ba56c4be5ffd",
+      "bytes": 21321
+    },
+    {
+      "file": "semaine-3-hermes-agent.md",
+      "sha256": "1b22a1367b67170e9b4d0d1cd97f5181e081f7027a2f813a5a5ae4a98a964dfe",
+      "bytes": 31265
+    },
+    {
+      "file": "semaine-3-nod.md",
+      "sha256": "72225f06ba0eb21bf21fa6b9e8ae776fbb33d409de6d3ee7254201a26abba0fd",
+      "bytes": 24304
+    },
+    {
+      "file": "semaine-3-taches-automatiques.md",
+      "sha256": "1d0fbe354f7c1829cb369730819102d2b7df5821221a02e0311b09ce24fca5a1",
+      "bytes": 5463
+    },
+    {
+      "file": "semaine-3-acces-mobile.md",
+      "sha256": "91d1cc72ac1301457d1571aad2379e99ec680a57b6ef9a1a4c9f70afdc1016f5",
+      "bytes": 8354
+    },
+    {
+      "file": "semaine-3-dokploy-alternative.md",
+      "sha256": "108fc5684630699a6d3807f3fd7b6613a544dbb19db48870dec5c993dc608351",
+      "bytes": 5626
+    },
+    {
+      "file": "semaine-3-claude-md.md",
+      "sha256": "5d9eede1369446f05f9a20189f4f25f621f07c1ed17e9cda31b4ee94118e3859",
+      "bytes": 6603
+    }
+  ]
+}
